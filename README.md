@@ -33,4 +33,4 @@ cd "F:\chink's Clipper"
 ### 3. Paste Any YouTube Link & Click Analyze!
 - Choose your preferred layout mode.
 - Preview the AI-detected viral hooks and retention scores.
-- Click **"Render 9:16 Short"** to generate mobile-ready MP4 clips that automatically save to your **Home Feed**!
+- Click **"Render 9:16 Short"** to generate mobile-ready MP4 clips that automatically save to your
